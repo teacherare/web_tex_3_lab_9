@@ -54,6 +54,6 @@
             'short_description' => ['Short text for student card', 'textarea'],
             'profile_description' => ['Student profile text', 'textarea'],
         ],
-        'automaticFields' => [],
+        'automaticFields' => ['short_description', 'profile_description'],
     ])
 </div>

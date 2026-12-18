@@ -55,7 +55,7 @@
             'position' => ['Position', 'input'],
             'short_intro' => ['Short introduction', 'textarea'],
         ],
-        'automaticFields' => ['position'],
+        'automaticFields' => ['position', 'short_intro'],
     ])
         </div>
     </div>
